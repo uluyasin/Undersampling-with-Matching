@@ -1,0 +1,6 @@
+name,domain,openml_id,openml_name,openml_version,md5,n_full,n_min_full,n,n_min,IR,d,n_nominal,missing_cells,cv_seed,subsample_seed
+german_credit,credit,31,credit-g,1,9a475053fed0c26ee95cd4525e50074c,1000,300,1000,300,2.33,61,13,0,20261215,
+taiwan_default,credit,42477,default-of-credit-card-clients,1,4efbcc48d388c8cff428950006198b4e,30000,6636,5000,1106,3.52,23,0,0,20261216,20303599.0
+give_me_some_credit,credit,46929,GiveMeSomeCredit,1,6d013a631b97b13d5372f097697e25a1,150000,10026,5000,334,13.97,10,0,1090,20261217,20308051.0
+telecom_churn,churn,40701,churn,1,607c0c779ce118bcd68b7668b01582c2,5000,707,5000,707,6.07,33,4,0,20261218,
+telco_churn,churn,42178,telco-customer-churn,1,283f18cbb7d53861816d248848f0ec00,7043,1869,5000,1327,2.77,45,15,9,20261219,20303300.0

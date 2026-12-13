@@ -1,0 +1,17 @@
+\begin{table}[!htbp]
+\centering
+\caption{Datasets of the operational check (OpenML identifiers and versions; $n$ after stratified subsampling to at most 5000 instances, full size in parentheses; $d$ after one-hot encoding). Profit parameters: credit scoring, ROI $=0.2644$, $P(\lambda=0)=0.55$, $P(\lambda=1)=0.10$; churn, CLV $=200$, $\delta=10$, $\phi=1$, $\gamma\sim\mathrm{Beta}(6,14)$.}
+\label{tab:s_op_data}
+\scriptsize
+\begin{tabular}{llrrrrrl}
+\toprule
+Dataset & Domain & OpenML & $n$ & $n_\mathrm{min}$ & IR & $d$ & Source \\
+\midrule
+German credit & credit & 31 (v1) & 1000 & 300 & 2.33 & 61 & \citet{hofmann1994statlog} \\
+Taiwan default & credit & 42477 (v1) & 5000 (30000) & 1106 & 3.52 & 23 & \citet{yeh2009comparisons} \\
+Give Me Some Credit & credit & 46929 (v1) & 5000 (150000) & 334 & 13.97 & 10 & \citet{creditfusion2011give} \\
+Telecom churn & churn & 40701 (v1) & 5000 & 707 & 6.07 & 33 & OpenML \\
+Telco churn & churn & 42178 (v1) & 5000 (7043) & 1327 & 2.77 & 45 & OpenML (IBM) \\
+\bottomrule
+\end{tabular}
+\end{table}

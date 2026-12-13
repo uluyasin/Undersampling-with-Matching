@@ -1,0 +1,26 @@
+\begin{table}[htbp]
+\centering
+\caption{Operational check on five credit-scoring and churn datasets with six classifiers. For each measure: average rank among the 16 methods of the main comparison (SMOTE and class weighting are references), number of dataset--classifier cases in which the method is significantly better/worse than RUS (B/W; corrected repeated cross-validation $t$-test, Holm-adjusted, $\alpha=0.05$), and median relative difference to RUS ($\tilde\Delta$). EMP: expected maximum profit (30 cases); EMC: expected misclassification cost at the cost ratio 5 (25 cases, no SVM; lower is better). CW: class weighting, undefined for $k$-NN.}
+\label{tab:operational}
+\small
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{lrrrrrrrrr}
+\toprule
+ & \multicolumn{3}{c}{EMP} & \multicolumn{3}{c}{EMC ($R=5$)} & \multicolumn{3}{c}{ROC-AUC} \\
+\cmidrule(lr){2-4}\cmidrule(lr){5-7}\cmidrule(lr){8-10}
+Method & Rank & B/W & $\tilde\Delta$ (\%) & Rank & B/W & $\tilde\Delta$ (\%) & Rank & B/W & $\tilde\Delta$ (\%) \\
+\midrule
+RUS & 7.25 &  &  & 5.84 &  &  & 6.27 &  &  \\
+MUS-BS & 13.05 & 0/18 & $-$18.7 & 13.46 & 1/15 & +18.7 & 13.20 & 0/20 & $-$6.4 \\
+MUS-BO & 12.98 & 0/18 & $-$19.1 & 13.14 & 1/15 & +18.7 & 13.40 & 0/20 & $-$6.6 \\
+MUS-CS & 6.85 & 0/0 & +0.1 & 5.84 & 0/0 & $-$0.2 & 6.00 & 0/0 & +0.2 \\
+MUS-CO & 7.02 & 0/0 & +0.2 & 5.56 & 0/0 & 0.0 & 5.13 & 0/0 & +0.2 \\
+\midrule
+NONE & 6.47 & 4/1 & +1.0 & 7.00 & 2/2 & +0.5 & 6.40 & 1/4 & $-$0.1 \\
+SMOTE & -- & 1/0 & +0.1 & -- & 1/8 & +7.2 & -- & 3/2 & +0.1 \\
+CW & -- & 3/1 & +1.6 & -- & 2/5 & +0.6 & -- & 3/1 & +0.4 \\
+\midrule
+Best non-MUS method & 3.40 & \multicolumn{2}{l}{ENN} & 3.76 & \multicolumn{2}{l}{ENN} & 4.47 & \multicolumn{2}{l}{ENN} \\
+\bottomrule
+\end{tabular}
+\end{table}

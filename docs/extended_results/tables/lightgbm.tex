@@ -1,0 +1,28 @@
+\begin{table}[!htbp]
+\centering
+\caption{LightGBM on the 55 benchmark datasets: average ranks among the 16 methods (lower is better), median differences to RUS ($\tilde\Delta$) with Holm-adjusted $p$-values of two-sided Wilcoxon signed-rank tests ($p_\mathrm{H}$; 48 comparisons per configuration and measure), and posterior probabilities that the method and RUS are practically equivalent ($P_\mathrm{ROPE}$) or that RUS is better ($P_\mathrm{RUS}$; Bayesian signed-rank test, ROPE $\pm0.01$). LGBM: \texttt{min\_child\_samples}$\,=5$; LGBM-d: library defaults ($=20$).}
+\label{tab:s_lightgbm}
+\scriptsize
+\setlength{\tabcolsep}{3.5pt}
+\begin{tabular}{llrrrrrrrrrr}
+\toprule
+ & & \multicolumn{5}{c}{G-mean} & \multicolumn{5}{c}{ROC-AUC} \\
+\cmidrule(lr){3-7}\cmidrule(lr){8-12}
+Config. & Method & Rank & $\tilde\Delta$ & $p_\mathrm{H}$ & $P_\mathrm{ROPE}$ & $P_\mathrm{RUS}$ & Rank & $\tilde\Delta$ & $p_\mathrm{H}$ & $P_\mathrm{ROPE}$ & $P_\mathrm{RUS}$ \\
+\midrule
+LGBM & RUS & 6.25 &  &  &  &  & 9.62 &  &  &  &  \\
+ & MUS-BS & 8.99 & $-$0.0223 & \textbf{$<$0.001} & 0.000 & 1.000 & 11.54 & $-$0.0134 & \textbf{$<$0.001} & 0.003 & 0.997 \\
+ & MUS-BO & 9.19 & $-$0.0307 & \textbf{$<$0.001} & 0.000 & 1.000 & 11.88 & $-$0.0143 & \textbf{$<$0.001} & 0.002 & 0.998 \\
+ & MUS-CS & 5.70 & +0.0011 & 1.000 & 0.987 & 0.000 & 8.15 & +0.0011 & \textbf{0.042} & 0.998 & 0.000 \\
+ & MUS-CO & 5.86 & +0.0012 & 1.000 & 0.999 & 0.000 & 8.65 & +0.0015 & \textbf{0.010} & 1.000 & 0.000 \\
+ & \multicolumn{11}{l}{Best non-MUS method: CC (G-mean, rank 6.15), NONE (ROC-AUC, rank 3.89)} \\
+\midrule
+LGBM-d & RUS & 7.35 &  &  &  &  & 9.98 &  &  &  &  \\
+ & MUS-BS & 10.63 & $-$0.0193 & \textbf{$<$0.001} & 0.000 & 1.000 & 11.50 & $-$0.0039 & \textbf{$<$0.001} & 0.070 & 0.930 \\
+ & MUS-BO & 10.86 & $-$0.0197 & \textbf{$<$0.001} & 0.000 & 1.000 & 11.77 & $-$0.0021 & \textbf{$<$0.001} & 0.065 & 0.935 \\
+ & MUS-CS & 7.09 & +0.0000 & 1.000 & 1.000 & 0.000 & 8.99 & +0.0001 & 0.149 & 1.000 & 0.000 \\
+ & MUS-CO & 6.80 & +0.0000 & 1.000 & 1.000 & 0.000 & 8.82 & +0.0002 & \textbf{0.023} & 1.000 & 0.000 \\
+ & \multicolumn{11}{l}{Best non-MUS method: NCR (G-mean, rank 5.40), NONE (ROC-AUC, rank 3.74)} \\
+\bottomrule
+\end{tabular}
+\end{table}
