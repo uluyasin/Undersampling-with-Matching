@@ -1,0 +1,35 @@
+{
+ "gmean": 0.0537651756288402,
+ "auc": 0.05433271547729368,
+ "bacc": 0.05433271547729379,
+ "sens": 0.15384615384615385,
+ "spec": 0.04518072289156627,
+ "f1": 0.11666666666666659,
+ "mcc": 0.09835513170278565,
+ "prauc": 0.16197968360644754,
+ "n_rows_compared": 33000,
+ "max_abs_diff_all_metrics": 0.16197968360644754,
+ "rows_compared": 33000,
+ "rows_differing": 46,
+ "units_differing": 14,
+ "samplers_differing": [
+  "CC"
+ ],
+ "datasets_differing": [
+  "car_good",
+  "car_vgood",
+  "kr_vs_k_three_vs_eleven",
+  "kr_vs_k_zero_one_vs_draw"
+ ],
+ "max_abs_diff_by_sampler": {
+  "CC": 0.16197968360644754,
+  "MUS-BO": 0.0,
+  "MUS-BS": 0.0,
+  "MUS-CS": 0.0,
+  "NM1": 0.0,
+  "NM2": 0.0,
+  "NM3": 0.0,
+  "RUS": 0.0
+ },
+ "max_abs_diff_excluding_CC": 0.0
+}
